@@ -1,0 +1,10 @@
+{
+  "title": "Smart Purchase Eligibility System",
+  "description": "A beginner Python program that determines customer discount eligibility based on age, membership status, and purchase amount using conditional statements and Boolean logic.",
+  "category": "Python",
+  "year": 2026,
+  "status": "In Progress",
+  "technologies": ["Python"],
+  "icon": "shopping-cart",
+  "live_url": "https://github.com/Travantiv2/smart-purchase-eligibility-system"
+}
